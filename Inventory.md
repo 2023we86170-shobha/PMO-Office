@@ -8,3 +8,6 @@ Prepared by: Shobha Rana
 | Monitor | 5 | Available |
 | Keyboard | 5 | Available |
 | Mouse | 5 | Available |
+| Server | 2 | Available |
+| Network Switch | 1 | Available |
+| Printer | 1 | Available |

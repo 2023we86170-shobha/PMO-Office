@@ -1,0 +1,21 @@
+PROJECT MANAGEMENT OFFICE
+
+Prepared by: Shobha Rana
+
+Subject: Introduction to DevOps
+Module: Source Code Management
+
+Project Name: PMO Office Management
+
+Objective:
+Manage project resources and inventory using Git and GitHub.
+
+Project Activities:
+1. Collect project requirements.
+2. Maintain office inventory.
+3. Allocate project resources.
+4. Monitor project progress.
+5. Prepare project status reports.
+
+Project Duration: 4 Weeks
+Project Status: In Progress
